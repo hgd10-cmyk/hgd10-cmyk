@@ -15,7 +15,7 @@ as I do about modelling it well.
 
 ## Featured projects
 - **Canterra Employee Attrition** — logistic regression on 4,410 employees
-  (AUC 0.737) with practical retention recommendations [group project]
+  (AUC 0.737) with practical retention recommendations. I led the written report, interpretation and recommendations. [group project]
 - **Washington, DC Airbnb Pricing** — R / Quarto regression on 1,828
   listings, explaining ~57% of price variation [group project]
 - **Ride Cancellation Prediction** — KNN classification on 10,000 taxi
@@ -23,7 +23,7 @@ as I do about modelling it well.
 - **Formula 1 Analysis** — in progress
 
 ## Connect
-- LinkedIn: [www.linkedin.com/in/hollie-dunkerley]
+- LinkedIn: https://www.linkedin.com/in/hollie-dunkerley/
 - Based in the Washington, DC area
 
 
